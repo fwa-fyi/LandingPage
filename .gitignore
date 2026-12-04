@@ -8,6 +8,8 @@
 OldLandingPage/
 index_dev.html
 
+old/
+
 # Logs
 *.log
 # Temporary files

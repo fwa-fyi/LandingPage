@@ -1,19 +1,20 @@
 {
-    "name": "FWA_P",
+    "name": "FWA_P — Friedrich W. A. Pittelkow",
     "short_name": "FWA_P",
+    "start_url": "/",
     "icons": [
         {
-            "src": "/android-chrome-192x192.png",
-            "sizes": "192x192",
-            "type": "image/png"
+            "src": "favicon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml"
         },
         {
-            "src": "/android-chrome-512x512.png",
-            "sizes": "512x512",
+            "src": "apple-touch-icon.png",
+            "sizes": "180x180",
             "type": "image/png"
         }
     ],
-    "theme_color": "#ffffff",
-    "background_color": "#ffffff",
+    "theme_color": "#000000",
+    "background_color": "#000000",
     "display": "standalone"
 }

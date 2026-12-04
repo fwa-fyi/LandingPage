@@ -1,7 +1,185 @@
-<!doctype html><html lang=en><meta charset=UTF-8><meta name=viewport content="width=device-width,initial-scale=1"><a rel=me href=https://mastodon.social/@monointerferenz></a><title>FWA_P</title><style>@font-face{font-family:systemmono;src:local('Courier New'),local('Courier'),local('monospace')}*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}:root{--black:#0a0a0a;--white:#cbcbcb;--gray:#888;--accent:#111}html{scroll-behavior:smooth}body{background:var(--black);color:var(--white);font-family:helvetica neue,Arial,sans-serif;min-height:100vh;overflow-x:hidden;position:relative}body::before{content:'';position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:9999;opacity:.04;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");background-size:256px 256px;animation:grain .5s steps(1)infinite}@keyframes grain{0%,100%{transform:translate(0,0)}10%{transform:translate(-5%,-10%)}20%{transform:translate(-15%,5%)}30%{transform:translate(7%,-25%)}40%{transform:translate(-5%,25%)}50%{transform:translate(-15%,10%)}60%{transform:translate(15%,0%)}70%{transform:translate(0%,15%)}80%{transform:translate(3%,35%)}90%{transform:translate(-10%,10%)}}body::after{content:'';position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:9998;background:repeating-linear-gradient(0,transparent,transparent 2px,rgba(0,0,0,3%) 2px,rgba(0,0,0,3%) 4px)}.container{max-width:1200px;margin:0 auto;padding:0 2rem;position:relative;z-index:1}.header{padding:3rem 0 2rem;border-bottom:2px solid var(--white);display:flex;justify-content:space-between;align-items:center}.logo{font-size:.85rem;font-family:courier new,Courier,monospace;letter-spacing:.3em;text-transform:uppercase;opacity:.7}.status{font-family:courier new,Courier,monospace;font-size:.7rem;letter-spacing:.15em;opacity:.5}.status .dot{display:inline-block;width:6px;height:6px;background:var(--white);border-radius:50%;margin-right:8px;animation:pulse 2s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}.hero{display:grid;grid-template-columns:1fr 1fr;gap:4rem;padding:4rem 0;align-items:start;min-height:60vh}.hero-text{padding-top:2rem}.hero-text h1{font-size:clamp(2.5rem,6vw,5rem);font-weight:900;letter-spacing:-.03em;line-height:.95;text-transform:uppercase;margin-bottom:2rem}.hero-text h1 span{display:block;font-size:.35em;font-weight:400;letter-spacing:.2em;text-transform:none;margin-top:1rem;opacity:.6;font-family:courier new,Courier,monospace}.tagline{font-size:1rem;line-height:1.8;opacity:.6;max-width:400px;font-family:courier new,Courier,monospace}.divider{width:60px;height:2px;background:var(--white);margin:2rem 0}.portrait-wrapper{position:relative;display:flex;justify-content:center;align-items:center}.portrait-frame{position:relative;width:100%;max-width:420px;aspect-ratio:3/4;overflow:hidden;border:3px solid var(--white);opacity:0;animation:revealImage 1.2s ease-out .3s forwards}@keyframes revealImage{0%{opacity:0;clip-path:inset(0 100% 0 0)}100%{opacity:1;clip-path:inset(0 0 0 0)}}.portrait-frame img{width:100%;height:100%;object-fit:cover;filter:grayscale(100%)contrast(1.1)brightness(.95);display:block;transition:transform .6s ease}.portrait-frame:hover img{transform:scale(1.03)}.portrait-glitch{position:absolute;inset:0;overflow:hidden;pointer-events:none}.portrait-glitch::before,.portrait-glitch::after{content:'';position:absolute;top:0;left:0;width:100%;height:100%;background-image:url(B.jpg);background-size:cover;background-position:50%;filter:grayscale(100%)contrast(1.1)brightness(.95)}.portrait-glitch::before{mix-blend-mode:screen;opacity:0;animation:glitchRed 4s infinite;clip-path:inset(0 0 0 0)}.portrait-glitch::after{mix-blend-mode:screen;opacity:0;animation:glitchBlue 4s infinite;clip-path:inset(0 0 0 0)}@keyframes glitchRed{0%,90%,100%{opacity:0;transform:translate(0);clip-path:inset(0 0 0 0)}92%{opacity:.6;transform:translate(-4px,2px);clip-path:inset(20% 0 40% 0)}94%{opacity:0;transform:translate(0);clip-path:inset(0 0 0 0)}96%{opacity:.5;transform:translate(3px,-1px);clip-path:inset(60% 0 10% 0)}98%{opacity:0;transform:translate(0);clip-path:inset(0 0 0 0)}}@keyframes glitchBlue{0%,85%,100%{opacity:0;transform:translate(0);clip-path:inset(0 0 0 0)}87%{opacity:.5;transform:translate(3px,-2px);clip-path:inset(50% 0 20% 0)}89%{opacity:0;transform:translate(0);clip-path:inset(0 0 0 0)}91%{opacity:.6;transform:translate(-2px,3px);clip-path:inset(10% 0 60% 0)}93%{opacity:0;transform:translate(0);clip-path:inset(0 0 0 0)}95%{opacity:.4;transform:translate(5px,0);clip-path:inset(35% 0 35% 0)}97%{opacity:0;transform:translate(0);clip-path:inset(0 0 0 0)}}.portrait-slice{position:absolute;left:0;width:100%;height:4px;background-image:url(B.jpg);background-size:cover;background-position:50%;filter:grayscale(100%)contrast(1.1)brightness(.95);opacity:0;z-index:2;animation:sliceMove 4s infinite}.portrait-slice:nth-child(1){top:30%;animation-delay:0s}.portrait-slice:nth-child(2){top:55%;animation-delay:1.5s}.portrait-slice:nth-child(3){top:75%;animation-delay:3s}@keyframes sliceMove{0%,88%,100%{opacity:0;transform:translateX(0)}90%{opacity:.7;transform:translateX(-8px)}92%{opacity:0;transform:translateX(0)}94%{opacity:.5;transform:translateX(6px)}96%{opacity:0;transform:translateX(0)}}.portrait-frame::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(10,10,10,.4) 100%);pointer-events:none}.portrait-label{position:absolute;bottom:-1.5rem;right:0;font-family:courier new,Courier,monospace;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;opacity:.4}.links-section{padding:4rem 0 6rem}.section-label{font-family:courier new,Courier,monospace;font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;opacity:.4;margin-bottom:3rem;display:flex;align-items:center;gap:1rem}.section-label::before{content:'';width:30px;height:1px;background:var(--white)}.links-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}.link-card{position:relative;border:1px solid rgba(240,240,240,.15);padding:2rem 1.5rem;text-decoration:none;color:var(--white);display:flex;flex-direction:column;gap:1rem;transition:all .4s cubic-bezier(.25,.46,.45,.94);background:0 0;cursor:pointer;overflow:hidden}.link-card::before{content:'';position:absolute;top:0;left:0;width:100%;height:3px;background:var(--white);transform:scaleX(0);transform-origin:left;transition:transform .4s cubic-bezier(.25,.46,.45,.94)}.link-card::after{content:'';position:absolute;inset:0;background:var(--white);opacity:0;transition:opacity .4s ease;z-index:0}.link-card:hover{border-color:var(--white);transform:translateY(-4px)}.link-card:hover::before{transform:scaleX(1)}.link-card:hover::after{opacity:1}.link-card:hover .link-icon,.link-card:hover .link-title,.link-card:hover .link-desc,.link-card:hover .link-arrow{color:var(--black)}.link-content{position:relative;z-index:1}.link-icon{font-size:1.8rem;line-height:1;transition:color .4s ease}.link-title{font-size:1.1rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;transition:color .4s ease}.link-desc{font-family:courier new,Courier,monospace;font-size:.7rem;opacity:.5;letter-spacing:.05em;transition:color .4s ease}.link-arrow{font-family:courier new,Courier,monospace;font-size:1.2rem;align-self:flex-end;transition:all .4s ease;opacity:.3}.link-card:hover .link-arrow{opacity:1;transform:translateX(4px)}.link-number{position:absolute;top:.8rem;right:1rem;font-family:courier new,Courier,monospace;font-size:.6rem;opacity:.2;letter-spacing:.1em}.contact-section{border-top:2px solid var(--white);padding:4rem 0;display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}.contact-label{font-family:courier new,Courier,monospace;font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;opacity:.4}.email-block{display:flex;flex-direction:column;gap:1.5rem}.email-link{font-size:clamp(1.2rem,3vw,2rem);font-weight:700;color:var(--white);text-decoration:none;position:relative;display:inline-block;transition:all .3s ease}.email-link::after{content:'';position:absolute;bottom:-4px;left:0;width:100%;height:2px;background:var(--white);transform:scaleX(0);transition:transform .4s ease}.email-link:hover::after{transform:scaleX(1)}.email-note{font-family:courier new,Courier,monospace;font-size:.75rem;opacity:.4;line-height:1.6}.contact-visual{display:flex;justify-content:center;align-items:center}.envelope{width:120px;height:80px;border:2px solid var(--white);position:relative;transition:all .4s ease;cursor:pointer}.envelope::before{content:'';position:absolute;top:0;left:0;width:0;height:0;border-left:60px solid var(--white);border-right:60px solid transparent;border-top:40px solid var(--white);transition:border-top-color .4s ease}.envelope:hover{transform:rotate(-3deg)scale(1.05)}.envelope:hover::before{border-top-color:var(--white);border-left-color:var(--white);border-right-color:transparent}.footer{border-top:1px solid rgba(240,240,240,.1);padding:2rem 0;display:flex;justify-content:space-between;align-items:center;font-family:courier new,Courier,monospace;font-size:.6rem;letter-spacing:.15em;opacity:.3}.fade-in{opacity:0;transform:translateY(20px);transition:opacity .8s ease,transform .8s ease}.fade-in.visible{opacity:1;transform:translateY(0)}.stagger>*{opacity:0;transform:translateY(15px);transition:opacity .6s ease,transform .6s ease}.stagger.visible>*:nth-child(1){transition-delay:0s}.stagger.visible>*:nth-child(2){transition-delay:.1s}.stagger.visible>*:nth-child(3){transition-delay:.2s}.stagger.visible>*:nth-child(4){transition-delay:.3s}.stagger.visible>*:nth-child(5){transition-delay:.4s}.stagger.visible>*:nth-child(6){transition-delay:.5s}.stagger.visible>*{opacity:1;transform:translateY(0)}.cursor-glow{position:fixed;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(240,240,240,3%) 0%,transparent 70%);pointer-events:none;z-index:9997;transform:translate(-50%,-50%);transition:opacity .3s ease}@media(max-width:768px){.container{padding:0 1.2rem}.header{padding:2rem 0 1.5rem;flex-direction:column;gap:.5rem;align-items:flex-start}.hero{grid-template-columns:1fr;gap:2.5rem;padding:2.5rem 0;min-height:auto}.hero-text{order:2;padding-top:0}.hero-text h1{font-size:2.5rem}.portrait-wrapper{order:1}.portrait-frame{max-width:280px;margin:0 auto}.links-grid{grid-template-columns:1fr;gap:1rem}.link-card{padding:1.5rem}.contact-section{grid-template-columns:1fr;gap:2rem;padding:3rem 0}.contact-visual{justify-content:flex-start}.footer{flex-direction:column;gap:.5rem;text-align:center}.cursor-glow{display:none}}@media(max-width:480px){.hero-text h1{font-size:2rem}.portrait-frame{max-width:220px}}</style><div class=cursor-glow id=cursorGlow></div><div class=container><header class="header fade-in"><div class=logo>Friedrich W. A. Pittelkow</div><div class=status><span class=dot></span>available</div></header><section class=hero><div class="hero-text fade-in"><h1>FWA_P
-<span>digital hub & crossroads</span></h1><div class=divider></div><p class=tagline>I'm doing things to the environment with sound, electronics and code.<div class=divider></div><a href=https://monointerferenz.de target=_blank rel=noopener class="link-card fade-in"><span class=link-number>00</span><div class=link-content><div class=link-icon>▣</div><div class=link-title>Portfolio</div><div class=link-desc>monointerferenz.de</div></div><span class=link-arrow>→</span></a></div><div class="portrait-wrapper fade-in"><div class=portrait-frame><img src=A.jpg alt=portrait loading=eager><div class=portrait-glitch><div class=portrait-slice></div><div class=portrait-slice></div><div class=portrait-slice></div></div></div><span class=portrait-label>[ portrait ]</span></div></section><section class=links-section><div class="section-label fade-in">navigate</div><div class="links-grid stagger" id=linksGrid><a href=https://blog.monointerferenz.de target=_blank rel=noopener class="link-card fade-in"><span class=link-number>01</span><div class=link-content><div class=link-icon>▤</div><div class=link-title>Blog</div><div class=link-desc>blog.monointerferenz.de</div></div><span class=link-arrow>→</span>
-</a><a href=https://mastodon.social/@monointerferenz target=_blank rel=noopener class="link-card fade-in"><span class=link-number>02</span><div class=link-content><div class=link-icon>◈</div><div class=link-title>Mastodon</div><div class=link-desc>@monointerferenz</div></div><span class=link-arrow>→</span>
-</a><a href=https://github.com/monointerferenz target=_blank rel=noopener class="link-card fade-in"><span class=link-number>03</span><div class=link-content><div class=link-icon>◉</div><div class=link-title>GitHub</div><div class=link-desc>monointerferenz</div></div><span class=link-arrow>→</span>
-</a><a href=https://github.com/FPittelkow target=_blank rel=noopener class="link-card fade-in"><span class=link-number>04</span><div class=link-content><div class=link-icon>◉</div><div class=link-title>GitHub</div><div class=link-desc>FPittelkow</div></div><span class=link-arrow>→</span>
-</a><a href=https://Instagram.com/monointerferenz target=_blank rel=noopener class="link-card fade-in"><span class=link-number>05</span><div class=link-content><div class=link-icon>◧</div><div class=link-title>Instagram</div><div class=link-desc>@monointerferenz</div></div><span class=link-arrow>→</span></a></div></section><section class="contact-section fade-in"><div class=contact-label>get in touch</div><div class=email-block><a href=mailto:mail@friedrich-pittelkow.de class=email-link>mail@friedrich-pittelkow.de</a><p class=email-note>open for collaboration,<br>feedback, or just a hello.</div><div class=contact-visual><a href=mailto:mail@friedrich-pittelkow.de class=envelope title="send email" aria-label="send email"></a></div></section><footer class="footer fade-in"><span>© 2026 FWA_P</span>
-<span>built with intention</span></footer></div><script>const glow=document.getElementById("cursorGlow");let mouseX=-200,mouseY=-200,glowX=-200,glowY=-200;function animateGlow(){glowX+=(mouseX-glowX)*.1,glowY+=(mouseY-glowY)*.1,glow.style.left=glowX+"px",glow.style.top=glowY+"px",requestAnimationFrame(animateGlow)}animateGlow();const observer=new IntersectionObserver(e=>{e.forEach(e=>{e.isIntersecting&&(e.target.classList.add("visible"),observer.unobserve(e.target))})},{threshold:.1,rootMargin:"0px 0px -50px 0px"});document.querySelectorAll(".fade-in").forEach(e=>{observer.observe(e)});const staggerObserver=new IntersectionObserver(e=>{e.forEach(e=>{e.isIntersecting&&(e.target.classList.add("visible"),staggerObserver.unobserve(e.target))})},{threshold:.05});document.querySelectorAll(".stagger").forEach(e=>{staggerObserver.observe(e)})</script>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FWA_P — Friedrich W. A. Pittelkow</title>
+  <meta name="description" content="Personal hub of Friedrich W. A. Pittelkow — sound, electronics and code.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:title" content="FWA_P">
+  <meta property="og:description" content="Personal hub — sound, electronics and code.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <a rel="me" href="https://mastodon.social/@monointerferenz"></a>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <div class="noise" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="tear" id="tear" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+
+  <div class="shell">
+
+    <!-- ══ MASTHEAD ══ -->
+    <header class="masthead reveal">
+      <span class="mast-name">Friedrich&nbsp;W.&nbsp;A.&nbsp;Pittelkow</span>
+      <span class="mast-meta">
+        <span class="blink">■</span> available
+        <span class="sep">/</span>
+        <span id="clock">--:--:--</span>
+      </span>
+    </header>
+
+    <!-- ══ HERO ══ -->
+    <section class="hero">
+
+      <div class="hero-left reveal">
+        <p class="kicker">personal index <span class="dim">// no.&nbsp;__ — 2026</span></p>
+
+        <h1 class="glitch" data-text="FWA_P">FWA_P</h1>
+
+        <p class="sub">digital hub &amp; crossroads</p>
+
+        <div class="rule" aria-hidden="true"></div>
+
+        <p class="lede">
+          I move things around until they behave: air with sound, electrons with
+          circuits, attention with code. This is the switchboard — everything I
+          make, write or break lives behind one of the lines below.
+        </p>
+
+        <div class="rule" aria-hidden="true"></div>
+
+        <!-- <ul class="spec" aria-label="focus areas">
+          <li><span class="dim">01</span> sound &amp; noise</li>
+          <li><span class="dim">02</span> electronics</li>
+          <li><span class="dim">03</span> code</li>
+        </ul> -->
+
+        <a class="cta" href="mailto:mail@friedrich-pittelkow.de">
+          <span data-scramble>transmit a signal</span>
+          <span class="cta-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <figure class="hero-right reveal">
+        <div class="frame" id="frame">
+          <img class="frame-base" src="assets/A.jpg" alt="Processed black and white portrait" width="743" height="1024"
+            fetchpriority="high">
+          <div class="frame-layer" aria-hidden="true"></div>
+          <div class="frame-bars" aria-hidden="true">
+            <i></i><i></i><i></i><i></i>
+          </div>
+          <div class="frame-invert" aria-hidden="true"></div>
+        </div>
+        <figcaption class="frame-cap">
+          <span>fig.01</span>
+          <span class="dim">/ 1-bit </span>
+        </figcaption>
+      </figure>
+
+    </section>
+
+    <div class="rule" aria-hidden="true"></div>
+
+    <!-- ══ TICKER ══ -->
+    <!-- <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>sound&nbsp;✦&nbsp;electronics&nbsp;✦&nbsp;code&nbsp;✦&nbsp;noise&nbsp;✦&nbsp;signals&nbsp;✦&nbsp;broken&nbsp;interfaces&nbsp;✦&nbsp;</span>
+        <span>sound&nbsp;✦&nbsp;electronics&nbsp;✦&nbsp;code&nbsp;✦&nbsp;noise&nbsp;✦&nbsp;signals&nbsp;✦&nbsp;broken&nbsp;interfaces&nbsp;✦&nbsp;</span>
+      </div>
+    </div> -->
+
+    <!-- ══ INDEX ══ -->
+    <section class="index">
+      <h2 class="section-head reveal">
+        <span class="dim">§</span> elsewhere
+        <span class="count dim">06 entries</span>
+      </h2>
+
+      <nav class="rows">
+        <a class="row reveal" href="https://monointerferenz.de" target="_blank" rel="noopener">
+          <span class="row-no">00</span>
+          <span class="row-name" data-scramble>Portfolio</span>
+          <span class="row-url dim">monointerferenz.de</span>
+          <span class="row-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="row reveal" href="https://blog.monointerferenz.de" target="_blank" rel="noopener">
+          <span class="row-no">01</span>
+          <span class="row-name" data-scramble>Blog</span>
+          <span class="row-url dim">blog.monointerferenz.de</span>
+          <span class="row-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="row reveal" href="https://mastodon.social/@monointerferenz" target="_blank" rel="noopener">
+          <span class="row-no">02</span>
+          <span class="row-name" data-scramble>Mastodon</span>
+          <span class="row-url dim">@monointerferenz</span>
+          <span class="row-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="row reveal" href="https://github.com/monointerferenz" target="_blank" rel="noopener">
+          <span class="row-no">03</span>
+          <span class="row-name" data-scramble>GitHub</span>
+          <span class="row-url dim">github.com/monointerferenz</span>
+          <span class="row-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="row reveal" href="https://github.com/FPittelkow" target="_blank" rel="noopener">
+          <span class="row-no">04</span>
+          <span class="row-name" data-scramble>GitHub</span>
+          <span class="row-url dim">github.com/FPittelkow</span>
+          <span class="row-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="row reveal" href="https://instagram.com/monointerferenz" target="_blank" rel="noopener">
+          <span class="row-no">05</span>
+          <span class="row-name" data-scramble>Instagram</span>
+          <span class="row-url dim">@monointerferenz</span>
+          <span class="row-arrow" aria-hidden="true">→</span>
+        </a>
+      </nav>
+    </section>
+
+    <!-- ══ TRANSMIT ══ -->
+    <section class="transmit">
+      <div class="transmit-left reveal">
+        <h2 class="section-head"><span class="dim">§</span> transmit</h2>
+        <a class="mail glitch" data-text="mail@friedrich-pittelkow.de"
+          href="mailto:mail@friedrich-pittelkow.de">mail@friedrich-pittelkow.de</a>
+        <p class="note dim">
+          open for collaboration, feedback, repairs,<br>
+          or a plain hello.
+        </p>
+      </div>
+
+      <div class="transmit-right reveal" aria-hidden="true">
+        <div class="packet">
+          <span class="packet-line dim">to: <b>fwa_p</b></span>
+          <span class="packet-line dim">from: <b>you</b></span>
+          <span class="packet-line dim">payload: <b>hi.txt</b></span>
+          <span class="packet-line">status: <b class="blink">■ awaiting input</b></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ FOOTER ══ -->
+    <footer class="footer reveal">
+      <span>© 2026 FWA_P</span>
+      <!-- <span class="dim">black &amp; white only — glitch on request</span> -->
+      <a href="#top" id="toTop">↑ top</a>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
